@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://usefulai.cloud/"><strong>探索 UsefulAI ↗</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/CarryChang?tab=repositories">查看所有项目 ↗</a>
+  <a href="./PROJECTS.md">原创项目索引 ↗</a>
   &nbsp;·&nbsp;
   <a href="https://usefulai.cloud/about/">关于我 ↗</a>
 </p>
