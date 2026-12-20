@@ -1,11 +1,13 @@
-# 项目索引
+# Cay Chan · 项目索引
 
-这里按用途整理我发布的原创仓库。主页只展示少量代表作品；完整的公开仓库（包括 fork）可在 [Repositories](https://github.com/CarryChang?tab=repositories) 查看。
+[← 返回个人主页](./README.md)　·　[查看所有公开仓库（含 Fork）](https://github.com/CarryChang?tab=repositories)
 
 ## AI、Agent 与工程工具
 
 | 项目 | 方向 |
 | :-- | :-- |
+| [dsh-prd-studio](https://github.com/CarryChang/dsh-prd-studio) | 将需求转成测试用例和脚本，记录仿真与实测结果，支持回归测试。 |
+| [dsh-evoInf-evoInfer](https://github.com/CarryChang/dsh-evoInf-evoInfer) | 用 EvoInfer 和 EvoKernel 调优 GPU 算子，验证大模型推理速度与精度。 |
 | [dsh-task2docker-studio](https://github.com/CarryChang/dsh-task2docker-studio) | 通过 SSH 把任务交给远程 Docker 容器执行。 |
 | [dsh-ip-studio](https://github.com/CarryChang/dsh-ip-studio) | 本地内容创作、检查与多平台排版工作流。 |
 | [dsh-iot-studio](https://github.com/CarryChang/dsh-iot-studio) | 可扩展的 IoT 设备接入层。 |

@@ -1,45 +1,24 @@
-<p align="center">
-  <img src="./assets/hero.svg" alt="Carry Chang — building useful AI" width="100%" />
-</p>
+<img src="./assets/hero.svg" width="100%" alt="Cay Chan · AI Engineer · UsefulAI · Agent Systems &amp; LLM Inference" />
 
-<h1 align="center">Hi, I'm Carry 👋</h1>
+你好，我是 **Cay Chan**，在上海做 AI 工程，也是 [UsefulAI](https://usefulai.cloud/) 的创建者。
 
-<p align="center">
-  把 AI 的可能性，变成能验证、能复用、真正用得起来的东西。<br />
-  <sub>AI engineering · Agent tools · Practical knowledge</sub>
-</p>
+我为 DeepSeek Harness 开发 Agent 工具，最近在研究怎么让大模型推理跑得更快。我把自己试过的方法写成[实用指南](https://usefulai.cloud/guides/)。
 
-<p align="center">
-  <a href="https://usefulai.cloud/"><strong>探索 UsefulAI ↗</strong></a>
-  &nbsp;·&nbsp;
-  <a href="./PROJECTS.md">原创项目索引 ↗</a>
-  &nbsp;·&nbsp;
-  <a href="https://usefulai.cloud/about/">关于我 ↗</a>
-</p>
+## 最近在做的工具
+
+**[PRD Studio](https://github.com/CarryChang/dsh-prd-studio)**　`TypeScript`<br />
+“温度达到 6°C 时开风扇。”如果程序写成了 `> 6`，怎么测出来？PRD Studio 把这句话转成测试用例，在 5、6、7°C 分别验证风扇状态。[看温控器示例 →](https://github.com/CarryChang/dsh-prd-studio/blob/main/skills/prd-studio/references/example.md)
+
+**[Task2Docker Studio](https://github.com/CarryChang/dsh-task2docker-studio)**　`TypeScript`<br />
+在笔记本上发起任务，通过 SSH 交给自己的 GPU 服务器。任务在 Docker 容器里跑，文件传输和日志跟踪都可以在本地完成。
+
+**[EvoInfer × EvoKernel](https://github.com/CarryChang/dsh-evoInf-evoInfer)**　`Python`<br />
+单个 GPU 算子变快了，整个模型能快多少？我把建立性能基线、调优算子、检查精度和端到端测速的步骤整理成了一个 Agent Skill。
+
+## 早期的中文 NLP 项目
+
+**如果住客给了五星，却在评论里抱怨隔音差呢？** 只看评分，很容易错过这类问题。我在[民宿满意度分析](https://github.com/CarryChang/Customer_Satisfaction_Analysis)中把评论按主题拆开，分别分析情感。相关实验包括[字符级 CNN](https://github.com/CarryChang/C-CNN-for-Chinese-Sentiment-Analysis) 和文本分类库 [litNlp](https://github.com/CarryChang/litNlp)。
 
 ---
 
-### ✦ 正在做什么
-
-我是一名 AI 工程师，也是 [UsefulAI](https://usefulai.cloud/) 的创建者。我关注 AI 与 Agent 在真实任务中的表现：从工具体验、系统设计到评测与落地，把实践过程写成可以直接使用的指南。
-
-| 方向 | 作品 | 看点 |
-| :-- | :-- | :-- |
-| **实用 AI** | [UsefulAI ↗](https://usefulai.cloud/) | AI 工具实测、入门指南与 Agent 工程实践，强调来源、验证方法和适用边界。 |
-| **Agent 工具** | [Task2Docker Studio ↗](https://github.com/CarryChang/dsh-task2docker-studio) | 把本地任务交给自己的 SSH 服务器，在 Docker 容器中隔离执行并跟踪日志。 |
-| **内容工具** | [DSH IP Studio ↗](https://github.com/CarryChang/dsh-ip-studio) | 从提纲、稿件检查到多平台排版的本地内容工作流。 |
-| **设备连接** | [DSH IoT Studio ↗](https://github.com/CarryChang/dsh-iot-studio) | 用品牌无关的 provider 接口连接 IoT 设备。 |
-
-### ◇ 过去的研究与开源
-
-我的早期工作集中在中文 NLP、用户评论挖掘与数据可视化。这些项目记录了从数据采集、建模到应用展示的完整过程。
-
-| 项目 | 内容 |
-| :-- | :-- |
-| [Customer Satisfaction Analysis](https://github.com/CarryChang/Customer_Satisfaction_Analysis) | 从民宿评论中抽取主题、分析情感，辅助理解用户满意度。 |
-| [litNlp](https://github.com/CarryChang/litNlp) | 基于 TensorFlow 2 的轻量级情感分析与文本分类库。 |
-| [C-CNN for Chinese Sentiment Analysis](https://github.com/CarryChang/C-CNN-for-Chinese-Sentiment-Analysis) | 字符级卷积网络的中文情感分析实践。 |
-
-<p align="center">
-  <sub>Build with curiosity. Test with evidence. Share what works.</sub>
-</p>
+[全部原创项目 ↗](./PROJECTS.md)　·　[UsefulAI ↗](https://usefulai.cloud/)　·　[关于我与联系方式 ↗](https://usefulai.cloud/about/)
